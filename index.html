@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کافه دوبار | قهوه، دسر و یک جای دنج</title>
+    <meta name="description" content="کافه دوبار؛ قهوه تازه‌دم، نسکافه، دسر و صبحانه در فضایی آرام و سبز. منو، ساعت کاری و آدرس.">
+    <script>
+        document.documentElement.classList.add("js");
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem("theme"); } catch (e) {}
+            if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            document.documentElement.dataset.theme = t;
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"کافه دوبار","openingHours":"Mo-Su 08:00-23:00","servesCuisine":"قهوه، دسر"}</script>
+</head>
+<body>
+
+<!-- OPENING: camera autofocus, then the lens (iris) opens -->
+<div class="intro" id="intro">
+    <div class="iris"></div>
+    <div class="focus">
+        <i></i><i></i><i></i><i></i>
+        <h1>کافه دوبار</h1>
+    </div>
+</div>
+
+<a class="chip logo" href="#home">کافه دوبار</a>
+<button class="chip theme-toggle" id="themeToggle" type="button" aria-label="تغییر حالت روشن و تاریک"></button>
+
+<nav class="rail" id="rail" aria-label="بخش‌های سایت">
+    <a href="#home" data-s="home"><i></i><span>خانه</span></a>
+    <a href="#about" data-s="about"><i></i><span>درباره ما</span></a>
+    <a href="#menu" data-s="menu"><i></i><span>منو</span></a>
+    <a href="#contact" data-s="contact"><i></i><span>تماس</span></a>
+</nav>
+
+<main>
+    <section id="home" class="hero">
+        <div class="slides" aria-hidden="true">
+            <div class="slide on"><img src="images/hero-1.jpg" alt=""></div>
+            <div class="slide"><img src="images/hero-2.jpg" alt=""></div>
+            <div class="slide"><img src="images/hero-3.jpg" alt=""></div>
+            <div class="slide"><img src="images/hero-4.jpg" alt=""></div>
+            <div class="slide"><img src="images/hero-5.jpg" alt=""></div>
+        </div>
+        <div class="hero-text">
+            <span class="tag">کافه · قهوه · شیرینی</span>
+            <h2>یک فنجان کافی نیست،<br><em>دوبار</em> بیا.</h2>
+            <a href="#menu" class="btn">مشاهده منو</a>
+        </div>
+        <div class="hero-ctl"><span id="count">۰۱ / ۰۵</span><div class="segs" id="segs"></div></div>
+    </section>
+
+    <section id="about">
+        <div class="about">
+            <div class="lens"><span class="lens-ring"></span><div class="lens-pic"><img src="images/hero-3.jpg" alt=""></div></div>
+            <div class="about-text">
+                <p class="eyebrow">درباره ما</p>
+                <h2>جایی که دوبار برمی‌گردی</h2>
+                <p class="lead">
+                    اسم دوبار از یک عادت ساده آمده: هر بار که قهوه‌مان تمام می‌شد، دلمان یکی دیگر می‌خواست.
+                    اینجا قهوه را تازه دم می‌کنیم، هر صبح شیرینی می‌پزیم و می‌خواهیم جایی باشد که دوست داشته باشی دوبار برگردی.
+                </p>
+                <ul class="pills"><li>قهوه‌ی تازه</li><li>شیرینی روزانه</li><li>فضای آرام</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu">
+        <div class="menu-head">
+            <p class="eyebrow">منوی ما</p>
+            <h2>روی هر آیتم بروید تا عکسش را ببینید</h2>
+        </div>
+        <div class="categories">
+            <button class="category active" data-category="all">همه</button>
+            <button class="category" data-category="coffee">قهوه</button>
+            <button class="category" data-category="cold">نوشیدنی سرد</button>
+            <button class="category" data-category="hot">نوشیدنی گرم</button>
+            <button class="category" data-category="dessert">دسر</button>
+            <button class="category" data-category="breakfast">صبحانه</button>
+            <button class="category" data-category="special">پیشنهاد ویژه</button>
+        </div>
+        <div class="menu-grid">
+            <ul class="list" id="list">
+                <li data-category="coffee"><button class="row" data-img="images/espresso.jpg" data-desc="یک شات غلیظ و خوش‌عطر قهوه."><b>اسپرسو</b><i></i><span data-price="100000"></span></button></li>
+                <li data-category="coffee"><button class="row" data-img="images/latte.jpg" data-desc="اسپرسو با شیر بخارداده؛ ملایم و نرم."><b>لاته کلاسیک</b><i></i><span data-price="160000"></span></button></li>
+                <li data-category="coffee"><button class="row" data-img="images/cappuccino.jpg" data-desc="اسپرسو با لایه‌ی کرمی شیر و کمی دارچین."><b>کاپوچینو</b><i></i><span data-price="150000"></span></button></li>
+                <li data-category="cold"><button class="row" data-img="images/iced-latte.jpg" data-desc="قهوه و شیر سرد روی یخ؛ خنک و ملایم."><b>آیس لاته</b><i></i><span data-price="180000"></span></button></li>
+                <li data-category="cold"><button class="row" data-img="images/mojito.jpg" data-desc="نعناع تازه، لیمو و یخ؛ خنک و ترش‌وشیرین."><b>موهیتو کلاسیک</b><i></i><span data-price="170000"></span></button></li>
+                <li data-category="hot"><button class="row" data-img="images/hot-chocolate.jpg" data-desc="شکلات داغ، غلیظ و کرمی."><b>هات چاکلت</b><i></i><span data-price="160000"></span></button></li>
+                <li data-category="dessert"><button class="row" data-img="images/brownie.jpg" data-desc="براونی گرم با بستنی وانیلی و سس شکلات."><b>براونی شکلاتی</b><i></i><span data-price="120000"></span></button></li>
+                <li data-category="breakfast"><button class="row" data-img="images/pancake.jpg" data-desc="پنکیک نرم با کره و عسل."><b>پنکیک کلاسیک</b><i></i><span data-price="220000"></span></button></li>
+                <li data-category="special"><button class="row" data-img="images/special.jpg" data-desc="یک اسپرسو و یک تکه چیزکیک فندقی، کنار هم."><b>کمبو ویژه</b><i></i><span data-price="250000"></span></button></li>
+            </ul>
+            <figure class="panel" id="panel">
+                <img id="pimg" alt="">
+                <figcaption><h3 id="pname"></h3><p id="pdesc"></p></figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact">
+            <p class="status" id="status"></p>
+            <h2>ما را پیدا کنید</h2>
+            <div class="info">
+                <div><h3>آدرس</h3><p>آدرس کافه را اینجا بنویسید</p></div>
+                <div><h3>ساعت کاری</h3><p>هر روز، ۸ صبح تا ۱۱ شب</p></div>
+                <div><h3>تلفن</h3><p dir="ltr" class="phone">۰۰۰ ۰۰۰۰ ۰۰۰۰</p></div>
+            </div>
+            <footer>© کافه دوبار</footer>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
